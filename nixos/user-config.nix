@@ -1030,6 +1030,11 @@
           "C_Cpp.default.includePath" = [
             "\${workspaceFolder}/lib/MFCommon"
           ];
+
+	  "raspberry-pi-pico.python3Path" = "/etc/profiles/per-user/ameen/bin/python";
+	  "clangd.arguments" = [
+	    "--query-driver=**/*arm-none-eabi*"
+	  ];
         };
       };
     };
